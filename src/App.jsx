@@ -1,4 +1,4 @@
-import Home from "./page/Home";
+import Home from "./page/home.jsx";
 function App() {
   return (
     <>
